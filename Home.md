@@ -10,4 +10,5 @@ This is the website accompanying the paper "Categorization Framework and Survey 
  * [[Spatial Granularity|Spatial Granularity]]
  * [[Sensor Modality|Sensor Modality]]
 
+Please send any questions to: mbkj@mmmi.sdu.dk
 
