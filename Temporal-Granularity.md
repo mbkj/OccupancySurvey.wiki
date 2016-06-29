@@ -1,4 +1,4 @@
 ![](https://raw.githubusercontent.com/mbkj/OccupancySurvey/master/temporalgranularity.png)
 
 * ***Periodic (33)*** [ChengCZLJZ12,ThakurSSA14,Erickson11a,TarziaDDM09,Christensen2014,MelfiRNC11,Christensen2014,MelfiRNC11,NguyenA12,GeorgievskiNA13,dong2011building,Dong20101038,Erickson2009,patti2014event,HarleH08,Caucheteux2013,Ghai2012,ThanayankizilGCS12,zhao2014occupant,zhao2013occupant,Chang2013,KoehlerZMD13,EbadatBVWJ13,JaramilloA13,Milenkovic2013,Milenkovic2013,Milenkovic2013,Hnat2012,SahaTSA14,Jin2014,KjaergaardWRT12,Conte2014,ToftkjaerK12,KhanNMJLLHCOP14,KleimingerBSS13,SchoofsDOR11,Kelly20091445,HeA14,Ranjan2014]
- * ***Event (15)*** [AgarwalBGLWW10,TeixeiraS07,Caucheteux2013,Hay2009,BalajiXNGA13,Beltran2013,ScottBKMHHV11,ScottBKMHHV11,Kamthe2009,Milenkovic2013,Milenkovic2013,Milenkovic2013,Duarte2013587,RuizBPSK14,RanjanYW13]
+* ***Event (15)*** [AgarwalBGLWW10,TeixeiraS07,Caucheteux2013,Hay2009,BalajiXNGA13,Beltran2013,ScottBKMHHV11,ScottBKMHHV11,Kamthe2009,Milenkovic2013,Milenkovic2013,Milenkovic2013,Duarte2013587,RuizBPSK14,RanjanYW13]
