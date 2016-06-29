@@ -1,3 +1,5 @@
+![](https://github.com/mbkj/OccupancySurvey/raw/master/sensormodality.png)
+
  * ***Sound (5)*** [[ThakurSSA14,NguyenA12,GeorgievskiNA13,dong2011building,Dong20101038,SahaTSA14,KhanNMJLLHCOP14|https://github.com/mbkj/OccupancySurvey/blob/master/occupancysurvey.bib]]
  * ***Force (9)*** [[TarziaDDM09,NguyenA12,GeorgievskiNA13,dong2011building,Dong20101038,patti2014event,Caucheteux2013,Ghai2012,ThanayankizilGCS12,ToftkjaerK12,ToftkjaerK12,KhanNMJLLHCOP14|https://github.com/mbkj/OccupancySurvey/blob/master/occupancysurvey.bib]]
  * ***EM Waves (15)*** [[ThakurSSA14,Christensen2014,MelfiRNC11,Christensen2014,MelfiRNC11,HarleH08,Ghai2012,ThanayankizilGCS12,BalajiXNGA13,KoehlerZMD13,ScottBKMHHV11,SahaTSA14,KjaergaardWRT12,Conte2014,ToftkjaerK12,RuizBPSK14,RanjanYW13,Ranjan2014|https://github.com/mbkj/OccupancySurvey/blob/master/occupancysurvey.bib]]
