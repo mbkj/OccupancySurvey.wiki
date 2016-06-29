@@ -1,0 +1,5 @@
+![](https://github.com/mbkj/OccupancySurvey/raw/master/temporalcoverage.png)
+
+ * ***Past (3)*** [[Chang2013,RuizBPSK14,SchoofsDOR11|https://github.com/mbkj/OccupancySurvey/blob/master/occupancysurvey.bib]]
+ * ***Future (8)*** [[Erickson11a,Erickson2009,zhao2014occupant,zhao2013occupant,Chang2013,KoehlerZMD13,ScottBKMHHV11,ScottBKMHHV11,Duarte2013587|https://github.com/mbkj/OccupancySurvey/blob/master/occupancysurvey.bib]]
+ * ***Present (43)*** [[ChengCZLJZ12,ThakurSSA14,AgarwalBGLWW10,Erickson11a,TarziaDDM09,Christensen2014,MelfiRNC11,Christensen2014,MelfiRNC11,NguyenA12,GeorgievskiNA13,dong2011building,Dong20101038,patti2014event,TeixeiraS07,HarleH08,Caucheteux2013,Ghai2012,ThanayankizilGCS12,zhao2014occupant,zhao2013occupant,Hay2009,Chang2013,BalajiXNGA13,Beltran2013,KoehlerZMD13,ScottBKMHHV11,ScottBKMHHV11,EbadatBVWJ13,Kamthe2009,JaramilloA13,Milenkovic2013,Milenkovic2013,Milenkovic2013,Hnat2012,SahaTSA14,Duarte2013587,Jin2014,KjaergaardWRT12,Conte2014,ToftkjaerK12,RuizBPSK14,KhanNMJLLHCOP14,KleimingerBSS13,RanjanYW13,SchoofsDOR11,Kelly20091445,HeA14,Ranjan2014|https://github.com/mbkj/OccupancySurvey/blob/master/occupancysurvey.bib]]
