@@ -1,0 +1,7 @@
+![](https://github.com/mbkj/OccupancySurvey/raw/master/sensingstrategy.png)
+
+ * ***Augment Persons (10)*** [[Christensen2014,MelfiRNC11,HarleH08,BalajiXNGA13,KoehlerZMD13,SahaTSA14,KjaergaardWRT12,Conte2014,ToftkjaerK12,RanjanYW13,Ranjan2014|https://github.com/mbkj/OccupancySurvey/blob/master/occupancysurvey.bib]]
+ * ***Augment the Environment (23)*** [[AgarwalBGLWW10,Erickson11a,NguyenA12,GeorgievskiNA13,dong2011building,Dong20101038,Erickson2009,patti2014event,TeixeiraS07,Caucheteux2013,zhao2014occupant,zhao2013occupant,Chang2013,Beltran2013,ScottBKMHHV11,Kamthe2009,Milenkovic2013,Milenkovic2013,Milenkovic2013,Hnat2012,SahaTSA14,Duarte2013587,Jin2014,KhanNMJLLHCOP14,Kelly20091445,HeA14|https://github.com/mbkj/OccupancySurvey/blob/master/occupancysurvey.bib]]
+ * ***Augment Objects (6)*** [[TarziaDDM09,NguyenA12,GeorgievskiNA13,Ghai2012,ThanayankizilGCS12,JaramilloA13,KhanNMJLLHCOP14,Ranjan2014|https://github.com/mbkj/OccupancySurvey/blob/master/occupancysurvey.bib]]
+ * ***Repurpose Infrastructure (12)*** [[ThakurSSA14,Christensen2014,MelfiRNC11,Christensen2014,MelfiRNC11,HarleH08,Ghai2012,ThanayankizilGCS12,Hay2009,BalajiXNGA13,EbadatBVWJ13,RuizBPSK14,KhanNMJLLHCOP14,KleimingerBSS13,SchoofsDOR11|https://github.com/mbkj/OccupancySurvey/blob/master/occupancysurvey.bib]]
+ * ***Occupant Interaction (2)*** [[ChengCZLJZ12,ScottBKMHHV11|https://github.com/mbkj/OccupancySurvey/blob/master/occupancysurvey.bib]]
