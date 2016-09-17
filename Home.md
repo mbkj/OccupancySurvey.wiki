@@ -10,5 +10,7 @@ This is the website accompanying the paper "Categorization Framework and Survey 
  * [[Sensor Modality|Sensor Modality]]
  * [[Modeling Strategy|Modeling Strategy]]
 
-Please send any questions to: mbkj@mmmi.sdu.dk
+List of Systems:
+ * [[System List|System List]]
 
+Please send any questions to: mbkj@mmmi.sdu.dk
